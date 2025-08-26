@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Instagram</title>
+    <!--estilos css-->
+    <style>
+
+        .container {
+         display: grid;
+         grid-template-columns: repeat(12, 1fr);
+         grid-template-rows: repeat(10, 1fr);
+         gap: 8px;
+        }
+    
+    .b {
+    grid-column: span 2 / span 2;
+    grid-row: span 9 / span 9;
+    grid-column-start: 1;
+    grid-row-start: 2;
+    background-color: #c999af;
+    }
+
+    .a {
+    grid-column: span 12 / span 12;
+    background-color: #c386a2;
+    }
+
+    .c {
+    grid-column: span 10 / span 10;
+    grid-row: span 3 / span 3;
+    grid-column-start: 3;
+    grid-row-start: 2;
+    background-color: #e8acc7;
+    }
+
+   .d {
+    grid-column: span 10 / span 10;
+    grid-row: span 3 / span 3;
+    grid-column-start: 3;
+    grid-row-start: 5;
+    background-color: #e09cad;
+    }
+
+   .e {
+    grid-column: span 10 / span 10;
+    grid-column-start: 3;
+    grid-row-start: 10;
+    background-color: #ffe5f0;
+    }
+
+    .f {
+    grid-column: span 10 / span 10;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 8;
+    background-color: #de9ebb;
+    }
+
+    /* incorporo el mediaquerie de resolucion 1200px el header se reduce*/
+    @media (min-width: 1200px) and (max-width: 1263px) {
+       .b {
+       grid-row: span 9 / span 9;
+       grid-column-start: 1;
+       grid-row-start: 2;
+       background-color: #c999af;
+       }
+
+       .a {
+       grid-column: span 12 / span 12;
+       background-color: #c386a2;
+       }
+
+       .c {
+       grid-column: span 11 / span 11;
+       grid-row: span 3 / span 3;
+       grid-column-start: 2;
+       grid-row-start: 2;
+       background-color: #e8acc7;
+       }
+
+       .d {
+       grid-column: span 11 / span 11;
+       grid-row: span 3 / span 3;
+       grid-column-start: 2;
+       grid-row-start: 5;
+       background-color: #e09cad;
+       }
+
+      .e {
+       grid-column: span 11 / span 11;
+       grid-column-start: 2;
+       grid-row-start: 10;
+       background-color: #ffe5f0;
+       }
+
+      .f {
+      grid-column: span 11 / span 11;
+      grid-row: span 2 / span 2;
+      grid-column-start: 2;
+      grid-row-start: 8;
+      background-color: #de9ebb;
+      }
+    }
+    </style>
+</head>
+</body>
+
+<div class="container">
+    <header class="b">
+        <h2>B</h2>
+    </header>
+    <nav class="a">
+        <h2>A</h2>
+    </nav>
+    <header class="c">
+        <h2>C</h2>
+    </header>
+    <article class="d">
+        <h2>D</h2>
+    </article>
+    <article class="e">
+        <h2>E</h2>
+    </article>
+    <footer class="f">
+        <h2>F</h2>
+    </footer>
+</div>
